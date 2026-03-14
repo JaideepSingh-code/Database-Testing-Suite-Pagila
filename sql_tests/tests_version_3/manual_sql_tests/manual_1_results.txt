@@ -1,0 +1,19 @@
+constraints/10_constraints_primary_keys_tests.sql ........................ ok
+constraints/11_constraints_foreign_keys_tests.sql ........................ ok
+crud_dml_behavior/65_crud_insert_success_tests.sql ....................... ok
+data_integrity/15_data_baseline_row_counts_tests.sql ..................... ok
+data_integrity/18_data_referential_integrity_tests.sql ................... ok
+data_integrity/24_data_dataset_sanity_tests.sql .......................... ok
+functions/31_functions_metadata_and_existence_tests.sql .................. ok
+materialized_views/49_matviews_existence_definition_and_index_tests.sql .. ok
+partitioning/55_partitioning_parent_structure_tests.sql .................. ok
+schema/01_schema_objects_tests.sql ....................................... ok
+schema/02_schema_sequences_tests.sql ..................................... ok
+schema/03_schema_tables_and_partitioning_tests.sql ....................... ok
+schema/04_schema_views_and_matviews_tests.sql ............................ ok
+triggers/25_triggers_function_and_definition_tests.sql ................... ok
+views/39_views_existence_and_definition_tests.sql ........................ ok
+views/40_views_executability_and_grain_tests.sql ......................... ok
+All tests successful.
+Files=16, Tests=272,  1 wallclock secs ( 0.03 usr  0.02 sys +  0.09 cusr  0.06 csys =  0.20 CPU)
+Result: PASS
