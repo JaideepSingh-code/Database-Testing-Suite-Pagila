@@ -45,3 +45,40 @@ Uses the Pagila database — a PostgreSQL port of the MySQL Sakila sample databa
 - **Database:** PostgreSQL
 - **Test Framework:** Pure SQL with DO blocks and RAISE NOTICE assertions
 - **Sample Database:** Pagila (DVD rental store)
+
+## Project Structure
+
+```
+Database-Testing-Suite-Pagila/
+├── pagila_dump.sql                          # Complete Pagila database dump
+├── sql_tests/
+│   └── tests_version_3/
+│       ├── ai_tests/                        # AI-generated test suites
+│       │   ├── schema/                      # Column signatures, defaults
+│       │   ├── constraints/                 # Domain, partition FK, unique indexes
+│       │   ├── data_integrity/              # Reference content, quality, payments
+│       │   ├── functions_ai/                # group_concat, inventory, rewards
+│       │   ├── triggers_ai/                 # Trigger counts, last_updated
+│       │   ├── views_ai/                    # View data correctness
+│       │   ├── materialized_views_ai/       # Refresh, reconciliation, staleness
+│       │   ├── partitioning_ai/             # Bounds, coverage, routing
+│       │   ├── crud_dml_ai/                 # Insert/update/delete success & failure
+│       │   ├── negative_ai/                 # Edge case and negative tests
+│       │   ├── business_rules_ai/           # Business rule consistency
+│       │   ├── regression_ai/               # Regression tests
+│       │   ├── reporting_ai/                # Reporting cross-consistency
+│       │   └── ai_1_results.txt             # AI test execution results
+│       └── manual_sql_tests/                # Manually-written test suites
+│           ├── schema/                      # Table/column existence
+│           ├── constraints/                 # PK, FK, check constraints
+│           ├── data_integrity/              # Referential integrity checks
+│           ├── functions/                   # Function behavior
+│           ├── triggers/                    # Trigger definitions
+│           ├── views/                       # View existence and execution
+│           ├── materialized_views/          # MV existence and indexes
+│           ├── partitioning/                # Partition parent structure
+│           ├── crud_dml_behavior/           # CRUD operations
+│           ├── manual_1_results.txt         # Manual test results (batch 1)
+│           └── manual_2_results.txt         # Manual test results (batch 2)
+└── README.md
+```
